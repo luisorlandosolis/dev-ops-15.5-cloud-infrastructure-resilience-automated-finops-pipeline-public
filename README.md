@@ -1,6 +1,6 @@
 # Dev-Ops-15.5: Cloud Infrastructure Resilience & Automated FinOps Pipeline
 
-![Dev-Ops-15.5 Architecture](diagrams/cloud-resilience-finops-architecture.jpg)
+![Dev-Ops-15.5 Architecture](diagrams/architecture-overview.jpeg)
 
 ![Azure](https://img.shields.io/badge/Cloud-Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Storage DR](https://img.shields.io/badge/DR-GRS_to_LRS_Failover-0EA5E9?style=flat)
