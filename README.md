@@ -109,13 +109,10 @@ AZURE COST MANAGEMENT API
 ## Proof of Work & Observability
 
 ### Grafana FinOps Dashboard
-
-![Grafana FinOps Overview](screenshots/grafana-finops-overview.jpg)
+<img src="screenshots/grafana-finops-overview.jpg?raw=true" alt="Grafana FinOps Overview" width="100%">
 
 ### SQL Server 2022 Query Verification
+<img src="screenshots/sql-etl-verification.jpg?raw=true" alt="SQL Server ETL Verification" width="100%">
 
-![SQL Server ETL Verification](screenshots/sql-etl-verification.jpg)
-
-### ETL Row-Count Reconciliation (PostgreSQL → SQL Server 2022)
-
-![ETL Reconciliation Check](screenshots/etl-reconciliation.jpg)
+### ETL Row-Count Reconciliation (PostgreSQL to SQL Server 2022)
+<img src="screenshots/etl-reconciliation.jpg?raw=true" alt="ETL Reconciliation Check" width="100%">
