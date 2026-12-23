@@ -71,6 +71,7 @@ AZURE COST MANAGEMENT API
                                                          [westus Promoted to Primary]
                                                          - Tier drops: GRS -> LRS
                                                          - Data after LastSyncTime lost
+```
 
 ---
 
@@ -96,15 +97,6 @@ AZURE COST MANAGEMENT API
 - **Operator Runbooks:** [docs/runbooks/finops-sync-operations.md](docs/runbooks/finops-sync-operations.md)
 
 ---
-
-## 5. Live Production Evidence (screenshots/)
-
-- screenshots/grafana-finops-dashboard.jpg
-- screenshots/sql-audit-results.jpg
-
-## Architecture Overview
-
-![Architecture Overview](diagrams/architecture-overview.jpeg)
 
 ## Proof of Work & Observability
 
