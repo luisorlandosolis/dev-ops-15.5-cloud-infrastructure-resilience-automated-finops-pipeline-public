@@ -23,6 +23,7 @@ The platform covers three core pillars:
 
 ### Architectural Design Principles
 
+
 - **RTO-First Failover Transparency:** Document exact Azure control-plane behavior during regional outages, including why GRS downgrades to LRS and how asynchronous replication defines the `LastSyncTime` RPO window.
 - **Deterministic Read-Only ETL:** Upstream PostgreSQL exports run strictly read-only, staging raw records (`dbo.finops_costs_raw`) before normalizing into the analytics layer (`dbo.finops_costs_clean`).
 - **Continuous Teardown Verification:** Pair infrastructure provisioning/teardown tests (VMSS, storage) with automated SQL lifecycle audits to prove zero orphaned spend.
@@ -32,6 +33,7 @@ The platform covers three core pillars:
 ## 2. Architecture & Control Flow
 
 ### Automated FinOps Data Pipeline (Daily Schedule)
+
 
 ```text
 AZURE COST MANAGEMENT API
@@ -58,6 +60,7 @@ AZURE COST MANAGEMENT API
 +-------------------------------+
 
 ### Azure Storage Regional Failover Flow (eastus -> westus)
+
 
 [eastus Primary] ---(Async Geo-Replication, LastSyncTime)---> [westus Secondary]
        |                                                              |
@@ -106,10 +109,13 @@ AZURE COST MANAGEMENT API
 ## Proof of Work & Observability
 
 ### Grafana FinOps Dashboard
+
 ![Grafana FinOps Overview](screenshots/grafana-finops-overview.png)
 
 ### SQL Server 2022 Query Verification
+
 ![SQL Server ETL Verification](screenshots/sql-etl-verification.png)
 
 ### ETL Row-Count Reconciliation (PostgreSQL → SQL Server 2022)
+
 ![ETL Reconciliation Check](screenshots/etl-reconciliation.png)
